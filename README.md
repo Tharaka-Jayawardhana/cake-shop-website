@@ -1,4 +1,4 @@
-# cake-shop-website
+# Cake-Haven
 In today's digital age, an online presence is essential for any business to thrive, including cake shops."Cake Haven" is a new cake shop that seeks to extend its business beyond physical locations by creating an engaging and user-friendly website. The proposed website will serve as an interactive platform for customers to browse products, place orders, and learn about the brand’s offerings.
 
 The primary goal of this project is to design and develop a fully functional website for "Cake Haven", allowing it to reach a wider audience and enhance its online visibility. This project will focus on providing a seamless and pleasant user experience with aesthetically pleasing designs, easy navigation, and robust e-commerce functionality. It will include features such as product browsing, customization options, online ordering, and delivery scheduling.
